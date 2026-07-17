@@ -40,8 +40,6 @@ ToDo-List/
 ├── index.html
 ├── styles.css
 ├── script.js
-├── screenshot.png
-└── README.md
 ```
 
 ---
